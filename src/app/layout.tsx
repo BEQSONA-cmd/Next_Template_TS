@@ -20,7 +20,7 @@ export default function App({ children }: AppProps) {
                 <Navbar />
 
                 {/* Main Content */}
-                <main className="bg-gray-900 min-h-[85vh]">{children}</main>
+                <main>{children}</main>
 
                 {/* Footer */}
                 <footer className="bg-gray-800 text-white p-4 absolute b-0 w-full">

@@ -17,7 +17,7 @@ export default function Home() {
     if (!isHydrated) return null;
 
     return (
-        <div className="min-h-screen flex flex-col justify-center items-center">
+        <div className="min-h-screen bg-gray-900 flex flex-col justify-center items-center">
             <main className="flex flex-col justify-center items-center">
                 <h1 className="text-4xl text-white font-bold mb-4">{headText}</h1>
                 <button
